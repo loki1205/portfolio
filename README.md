@@ -45,9 +45,9 @@ A collection of AI-powered productivity and automation agents:
 
 ## Links
 
-* Portfolio: [Added Later]
-* GitHub: https://github.com/loki1205
-* LinkedIn: https://www.linkedin.com/in/loknath-kumar-mishra/
+* Portfolio: [Link](https://loki1205.github.io/portfolio/)
+* GitHub: [Link](https://github.com/loki1205)
+* LinkedIn: [Link](https://www.linkedin.com/in/loknath-kumar-mishra/)
 
 ## Running Locally
 
